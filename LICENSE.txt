@@ -1,0 +1,5 @@
+Copyright (c) 2026 Aleksau00. All rights reserved.
+
+This repository is a showcase. You may look at it and link to it. The code,
+images, clips and text may not be copied, changed, republished or used in
+another game or project without written permission.
